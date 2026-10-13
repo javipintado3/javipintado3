@@ -4,9 +4,9 @@
 
 # Javier Pintado Navarro
 
-**Desarrollador Full Stack** · Sevilla, España
+**Full Stack Developer** · Seville, Spain
 
-Construyo aplicaciones web de principio a fin: APIs en **Spring Boot** y interfaces en **React** y **Angular**.
+I build web apps from start to finish: APIs with **Spring Boot** and interfaces with **React** and **Angular**.
 
 <a href="https://javier-pintado-portfolio.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
@@ -19,19 +19,26 @@ Construyo aplicaciones web de principio a fin: APIs en **Spring Boot** y interfa
 
 ---
 
-## Sobre mí
+## About me
 
-Actualmente trabajo como **Desarrollador Full Stack en Viafirma**, donde participo en el
-desarrollo de aplicaciones web en producción.
+I like to learn fast and build things that work from start to finish. Outside of code: gym and running. I come from competitive rowing, and it taught me to train every day, even when I don't feel like it.
 
-Antes fui **Técnico IoT en Cibernos**, trabajando con redes, hardware, comunicaciones y
-sistemas IoT — una base poco habitual que me ayuda a entender el sistema completo, no solo
-la capa de aplicación.
+## What I'm doing now
 
-Formación: **Grado Superior en Desarrollo de Aplicaciones Web** (IES Alixar).
+- 🚀 Growing my own apps, like EduVibe, to practice everything I learn.
+- ⚛️ Learning more about the frontend, with **React** and **Angular**.
+- 🍃 Going deeper into **Spring Boot** and its latest features.
 
-Fuera del código: gimnasio y running. Vengo del remo de competición, y de ahí me traje la
-disciplina de entrenar todos los días aunque no apetezca.
+## Experience
+
+- **Full Stack Developer** · Viafirma · *now*  
+  I help build web applications that run in production, with React and Java.
+- **IoT Technician** · Cibernos  
+  I worked with networks, hardware, communications and IoT systems. This is an unusual background, and it helps me see the whole system, not just the app.
+
+## Education
+
+- **Higher Vocational Degree in Web Application Development** · IES Alixar
 
 ## Stack
 
@@ -52,7 +59,7 @@ disciplina de entrenar todos los días aunque no apetezca.
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
-**Datos y herramientas**
+**Data and tools**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
@@ -60,34 +67,35 @@ disciplina de entrenar todos los días aunque no apetezca.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-## Proyectos destacados
+## Featured projects
 
-### [EduVibe — Plataforma Educativa Interactiva](https://github.com/javipintado3/Plataforma-Educativa-Interactiva---EduVibe)
+### [EduVibe — Learning Management Platform](https://github.com/javipintado3/Eduvibe-v2)
 
-Plataforma educativa interactiva con backend en **Spring Boot** y frontend en **Angular**.
+A full-stack education platform, somewhere between Google Classroom and Moodle. Teachers create classes, assignments and exams. Students hand in their work and check their grades.
 
-`Spring Boot` · `Angular` · `Java`
+- Assignments with **rubric grading**
+- **Timed exams** that are graded automatically
+- **Discussion forums** and a calendar for each class
+- **Analytics** to find students who are falling behind
+- Security: email verification, two-step login, and GDPR data tools
 
-### [Portfolio personal](https://github.com/javipintado3/personal-portfolio)
+<img src="https://raw.githubusercontent.com/javipintado3/Eduvibe-v2/main/docs/screenshots/mis-clases.jpg" width="600" alt="EduVibe: the My classes page" />
 
-Mi portafolio web, construido con **TypeScript** y desplegado en **Vercel**.
+`Spring Boot` · `Angular` · `PostgreSQL` · `Docker`
+
+### [Personal portfolio](https://github.com/javipintado3/personal-portfolio)
+
+My personal website, built with **TypeScript** and deployed on **Vercel**.
 
 **→ [javier-pintado-portfolio.vercel.app](https://javier-pintado-portfolio.vercel.app/)**
 
 `TypeScript` · `Vercel`
 
-## Estadísticas
+## Let's talk
 
-<div align="center">
+I am always open to new challenges and opportunities that help me grow as a developer.
 
-<img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=javipintado3&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_border=true" alt="Estadísticas de GitHub" />
-<img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=javipintado3&layout=compact&langs_count=8&theme=algolia&hide_border=true" alt="Lenguajes más usados" />
-
-</div>
-
-## Hablemos
-
-Estoy abierto a nuevas oportunidades como desarrollador full stack.
+📧 **Email:** [jpintadonav@gmail.com](mailto:jpintadonav@gmail.com)
 
 <div align="center">
 
@@ -96,6 +104,9 @@ Estoy abierto a nuevas oportunidades como desarrollador full stack.
 </a>&nbsp;
 <a href="https://javier-pintado-portfolio.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>&nbsp;
+<a href="mailto:jpintadonav@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 </div>
