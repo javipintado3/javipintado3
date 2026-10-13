@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/117853529?v=4" width="200" height="200" alt="Javier Pintado Navarro" style="border-radius:50%" />
-
 # Javier Pintado Navarro
 
 **Full Stack Developer** · Seville, Spain
