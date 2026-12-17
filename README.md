@@ -111,6 +111,29 @@ A mobile social network to log and share strength workouts. Build your split, tr
 <tr>
 <td colspan="2" valign="top">
 
+### 👾 [Pac-Man](https://github.com/javipintado3/Pacman)
+
+My vocational degree (HLC) final project, rebuilt from scratch. A browser Pac-Man made with plain **JavaScript** and Canvas, with no frameworks and no build step. → [Play it online](https://javipintado3.github.io/Pacman/)
+
+- **Two looks**: old arcade pixels (Bits) and modern neon (HD)
+- **Two players**, in turns or both at once in the same maze
+- **Arcade sound made in code** with the Web Audio API, no audio files
+- **Installable PWA** that works offline, with stats and achievements
+- Box art drawn by code and an **old-style PDF instruction manual**
+
+`JavaScript` · `Canvas` · `Web Audio` · `PWA`
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/javipintado3/Pacman/main/docs/manual/img/en-game.png" alt="Pac-Man: a game with scared ghosts" height="400" />
+  <img src="https://raw.githubusercontent.com/javipintado3/Pacman/main/docs/manual/img/en-together.png" alt="Pac-Man: two players at once" height="400" />
+  <img src="https://raw.githubusercontent.com/javipintado3/Pacman/main/docs/manual/img/en-skins.png" alt="Pac-Man: skins" height="400" />
+</p>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### 🌐 [Personal portfolio](https://github.com/javipintado3/personal-portfolio)
 
 My personal website, built with **TypeScript** and deployed on **Vercel** → [javier-pintado-portfolio.vercel.app](https://javier-pintado-portfolio.vercel.app/)
